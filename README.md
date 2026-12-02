@@ -22,7 +22,7 @@ make clean
 ### Файли
 
 ```
-lab05-threads/
+EOM_5/
 ├── README.md
 ├── Makefile
 ├── first_thread.c
